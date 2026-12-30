@@ -2,7 +2,7 @@
 
 Columns used in this project, in the order they appear in the pipeline: staging, then derived fields, then the benchmark output.
 
-**Source:** HCAI (California Department of Health Care Access and Information), *Hospital Annual Financial Data, Selected Data File*, CY2025 file. Definitions below are paraphrased from HCAI's *Selected Data File Documentation* and Glossary ([add link to the HCAI documentation page here]). The source file has 246 columns; this project uses the ones listed here.
+**Source:** HCAI (California Department of Health Care Access and Information), *Hospital Annual Financial Data, Selected Data File*, CY2025 file. Definitions below are paraphrased from HCAI's *Selected Data File Documentation* and Glossary ([CHHS Open Data Portal](https://data.chhs.ca.gov/dataset/hospital-annual-financial-data-selected-data-pivot-tables)). The source file has 246 columns; this project uses the ones listed here.
 
 **Conventions**
 - Dollar amounts are in whole US dollars.
